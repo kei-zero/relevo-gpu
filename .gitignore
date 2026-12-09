@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+prueba-blender/
+prueba-blender-k/
