@@ -12,7 +12,7 @@ y la salida vuelve a la misma carpeta.
 Hace falta Linux o macOS, Python 3.10+, [uv](https://docs.astral.sh/uv/) y [pueue](https://github.com/Nukesor/pueue) (con `pueued` corriendo).
 
 ```sh
-git clone https://github.com/kei-nyxseth/relevo-gpu ~/relevo && ln -s ~/relevo/relevo.py ~/.local/bin/relevo
+git clone https://github.com/kei-zero/relevo-gpu ~/relevo && ln -s ~/relevo/relevo.py ~/.local/bin/relevo
 uv tool install modal && modal setup                      # cuenta en modal.com (pide tarjeta; trae crédito gratis al mes)
 uv tool install kaggle --with six && kaggle auth login    # opcional: cuenta en kaggle.com con teléfono verificado
 pueue group add gpu                                       # solo si tienes gráfica local; un trabajo a la vez
